@@ -1,9 +1,8 @@
 # Golden Loom
 
-Catálogo digital con probador virtual de Golden Loom, ropa personalizada en Guatemala.
+Ropa personalizada en Guatemala.
 
 - `index.html` catálogo digital (fotos en `img/`)
+- `probador/` probador virtual
 
-- Probador virtual integrado (fotos `img/pv-*`)
-
-Para cambiar productos, colores o el número de WhatsApp, busca "DATOS (CAMBIA AQUÍ)" o "CAMBIA AQUÍ" dentro de index.html.
+Para cambiar productos, colores o el número de WhatsApp, busca "CAMBIA AQUÍ" dentro de cada index.html.
