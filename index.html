@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Golden Loom · Catálogo</title>
+<meta name="claude:search" content="Catálogo digital de una tienda de ropa personalizada: polos, camisas, camisetas, ropa reflectiva, sin manga e infantil, con fotos de cada prenda y sus colores. Se elige color, tela, técnica y tallas, se arma una lista y se pide la cotización por WhatsApp. Diseño de tienda de moda en blanco, negro y dorado, parecido a una tienda en línea de ropa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--ink:#0E0E0E;--soft:#6B6B6B;--tile:#F3F2EF;--line:#E4E2DD;--gold:#B08A3E;--gold2:#D7B56D;--black:#0B0B0B;--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+img{display:block;max-width:100%}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+
+/* barra superior */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
+.mark{font:800 22px/1 Archivo,sans-serif;letter-spacing:.32em;text-decoration:none;justify-self:center;padding-inline-start:.32em}
+.mark b{color:var(--gold);font-weight:800}
+.tl,.tr{display:flex;gap:22px;align-items:center;font-size:14px}
+.tr{justify-self:end}
+.tl a,.tr a,.tr button{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.tl a:hover,.tr a:hover,.tr button:hover{color:var(--gold)}
+.bag{position:relative}
+.bag svg{width:22px;height:22px}
+.bag i{position:absolute;top:6px;right:-10px;background:var(--gold);color:#fff;font-style:normal;font-size:11px;font-weight:600;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px}
+@media(max-width:760px){.tl .hide,.tr .hide{display:none}.mark{font-size:17px;letter-spacing:.24em}}
+
+/* portada */
+.hero{background:var(--black);color:#F4F1EA;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;min-height:min(78vh,720px);gap:24px}
+.hero:before{content:"";position:absolute;right:-10%;top:-20%;width:75%;height:140%;background:radial-gradient(closest-side,rgba(215,181,109,.22),rgba(215,181,109,.06) 55%,transparent 75%)}
+.hero h1{font:300 clamp(40px,6vw,78px)/1.02 Inter,sans-serif;letter-spacing:-.02em;margin:0 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold2);font-weight:400}
+.hero p{color:#BDB7AA;max-width:440px;font-size:16px;margin:0 0 28px}
+.hero .txt{position:relative;z-index:2;padding:48px 0}
+.line{display:block;width:56px;height:1px;background:var(--gold2);margin-bottom:22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b{min-height:48px;padding:0 26px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:14px;font-weight:500;text-decoration:none;border:1px solid currentColor;transition:background .2s,color .2s,border-color .2s}
+.b.gold{background:var(--gold);border-color:var(--gold);color:#0B0B0B}
+.b.gold:hover{background:var(--gold2);border-color:var(--gold2)}
+.b.ghost:hover{background:#F4F1EA;color:#0B0B0B}
+.b.dark{background:var(--black);color:#fff;border-color:var(--black)}
+.b.dark:hover{background:var(--gold);border-color:var(--gold);color:#0B0B0B}
+.b.out{border-color:var(--ink)}
+.b.out:hover{background:var(--ink);color:#fff}
+.stagepics{position:relative;height:min(70vh,640px);z-index:1}
+.stagepics img{position:absolute;bottom:4%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6));transition:transform 1s var(--ease)}
+.stagepics .a{left:2%;height:72%;transform:rotate(-4deg)}
+.stagepics .b2{left:30%;height:92%;z-index:2}
+.stagepics .c{right:-2%;bottom:2%;height:52%;transform:rotate(6deg);z-index:3}
+.stagepics:hover .a{transform:rotate(-6deg) translateX(-8px)}.stagepics:hover .c{transform:rotate(6deg) translateX(8px)}
+.facts{border-top:1px solid rgba(255,255,255,.12);position:relative;z-index:2}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));min-height:auto;gap:0}
+.facts .wrap>div{padding:18px 0;font-size:13px;color:#BDB7AA}
+.facts b{display:block;color:#F4F1EA;font-weight:500;font-size:15px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:auto}.stagepics{height:380px}.hero .txt{padding:36px 0 0}.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* categorías */
+.cats{position:sticky;top:64px;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.cats .wrap{display:flex;align-items:center;gap:6px}
+.chips{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.chips button{flex:none;min-height:52px;padding:0 14px;font-size:14px;color:var(--soft);border-bottom:2px solid transparent}
+.chips button:hover{color:var(--ink)}
+.chips button[aria-pressed=true]{color:var(--ink);border-color:var(--gold);font-weight:500}
+.search{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);min-height:40px;width:220px}
+.search svg{width:16px;height:16px;color:var(--soft);flex:none}
+.search input{border:0;outline:0;background:none;width:100%;font-size:16px;padding:6px 0}
+@media(max-width:760px){.search{display:none}}
+
+/* rejilla */
+.sec{padding:44px 0 20px}
+.sechd{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sechd h2{font:300 clamp(28px,3.4vw,42px)/1.05 Inter,sans-serif;letter-spacing:-.01em;margin:0}
+.sechd p{margin:6px 0 0;color:var(--soft);max-width:560px}
+.count{font-size:13px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 18px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 10px}}
+.card{display:flex;flex-direction:column;gap:10px;text-align:start;animation:up .5s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.ph{position:relative;aspect-ratio:3/4;background:var(--tile);overflow:hidden;width:100%}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:9% 8%;transition:transform .7s var(--ease),opacity .25s}
+.ph.real img{object-fit:cover;padding:0}
+.card:hover .ph img{transform:scale(1.045)}
+.ph .tag{position:absolute;left:10px;top:10px;background:#fff;font-size:11px;padding:4px 8px;font-weight:500;z-index:2}
+.ph .tag.g{background:var(--black);color:var(--gold2)}
+.ph .quick{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.95);min-height:42px;font-size:13px;font-weight:500;display:grid;place-items:center;opacity:0;transform:translateY(8px);transition:.25s var(--ease);z-index:2}
+.card:hover .quick,.card:focus-within .quick{opacity:1;transform:none}
+@media(hover:none){.ph .quick{display:none}}
+.meta{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.meta b{font-weight:500;font-size:14px;display:block}
+.meta span{font-size:13px;color:var(--soft)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dots button{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.18);position:relative}
+.dots button:after{content:"";position:absolute;inset:-6px}
+.dots button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink)}
+.dots small{font-size:12px;color:var(--soft);margin-inline-start:2px}
+.empty{padding:40px 0;color:var(--soft)}
+
+/* banda editorial */
+.band{background:var(--black);color:#F4F1EA;margin-top:50px}
+.band .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;padding-top:70px;padding-bottom:70px}
+.band h2{font:300 clamp(30px,4vw,52px)/1.04 Inter,sans-serif;margin:0 0 16px;letter-spacing:-.01em}
+.band h2 em{font-style:normal;color:var(--gold2)}
+.band p{color:#BDB7AA;margin:0 0 22px;max-width:480px}
+.steps{display:grid;gap:0;margin:0 0 28px;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.steps li i{font-style:normal;color:var(--gold2);font-family:Archivo,sans-serif;font-weight:500}
+.steps b{font-weight:500;display:block}
+.steps span{color:#A9A398;font-size:14px}
+.mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto;gap:12px}
+.mosaic figure{margin:0;position:relative;background:#171717;overflow:hidden}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .cut img{object-fit:contain;padding:10%;background:radial-gradient(closest-side,#2A2418,#171717)}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;background:rgba(0,0,0,.6);color:#E9E3D6;padding:4px 8px}
+.techs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.techs span{border:1px solid rgba(215,181,109,.45);color:#E9DDBF;padding:6px 12px;font-size:13px}
+@media(max-width:860px){.band .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* telas */
+.fabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.fabs div{padding:18px 16px 20px 0;border-bottom:1px solid var(--line)}
+.fabs b{font-weight:500;display:block;margin-bottom:4px}
+.fabs span{font-size:13px;color:var(--soft)}
+@media(max-width:900px){.fabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+footer{background:var(--black);color:#BDB7AA;margin-top:70px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,1fr));gap:30px;padding-top:50px;padding-bottom:40px}
+footer h4{color:#F4F1EA;font-weight:500;margin:0 0 10px;font-size:14px}
+footer a{text-decoration:none;display:block;padding:4px 0}footer a:hover{color:var(--gold2)}
+footer .mark{color:#F4F1EA;justify-self:start;display:inline-block;padding:0;margin-bottom:12px}
+footer .legal{border-top:1px solid rgba(255,255,255,.1);padding:16px 0;font-size:12px}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+/* panel lateral */
+.scrim{position:fixed;inset:0;background:rgba(10,10,10,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(980px,100%);background:#fff;z-index:41;transform:translateX(100%);transition:transform .45s var(--ease);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer.sm{width:min(460px,100%)}
+.dhd{display:flex;align-items:center;justify-content:space-between;padding:0 20px;min-height:60px;border-bottom:1px solid var(--line);flex:none}
+.dhd h3{margin:0;font-weight:500;font-size:15px}
+.x{width:44px;height:44px;display:grid;place-items:center}
+.x svg{width:20px;height:20px}
+.pd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);flex:1;overflow:auto}
+.gal{background:var(--tile);position:relative;min-height:420px}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:7%}
+.gal.real img{object-fit:cover;padding:0}
+.gal .tag{position:absolute;left:14px;top:14px;background:var(--black);color:var(--gold2);font-size:12px;padding:5px 10px;z-index:2}
+.thumbs{position:absolute;left:14px;bottom:14px;right:14px;display:flex;gap:6px;overflow-x:auto;z-index:2}
+.thumbs button{flex:none;width:54px;height:68px;background:#fff;border:1px solid var(--line);padding:3px}
+.thumbs button[aria-pressed=true]{border-color:var(--ink)}
+.thumbs img{position:static;width:100%;height:100%;object-fit:contain;padding:0}
+.info{padding:26px clamp(18px,3vw,34px) 30px;display:flex;flex-direction:column;gap:4px}
+.info h2{font:300 30px/1.1 Inter,sans-serif;margin:0}
+.info .sub{color:var(--soft);font-size:14px;margin:6px 0 4px}
+.info .ask{font-size:13px;color:var(--gold);font-weight:500}
+.lbl{display:flex;justify-content:space-between;font-size:13px;margin:20px 0 8px}
+.lbl b{font-weight:600}.lbl span{color:var(--soft)}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{min-height:40px;padding:0 14px;border:1px solid var(--line);font-size:13px}
+.opts button:hover{border-color:var(--ink)}
+.opts button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw button{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink)}
+.sizes{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}
+.sz{border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:4px}
+.sz b{font-weight:500;font-size:13px;min-width:28px;text-align:center}
+.sz button{width:34px;height:34px;font-size:17px;color:var(--soft)}
+.sz button:hover{color:var(--ink)}
+.sz output{min-width:2ch;text-align:center;font-weight:600;font-size:14px}
+textarea{width:100%;border:1px solid var(--line);min-height:70px;padding:10px;font-size:16px;resize:vertical}
+.acts{display:grid;gap:8px;margin-top:22px}
+.acts .b{width:100%}
+.note{font-size:12px;color:var(--soft);margin-top:10px}
+@media(max-width:820px){.pd{grid-template-columns:minmax(0,1fr)}.gal{min-height:62vh}}
+.list{flex:1;overflow:auto;padding:6px 20px}
+.it{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.it .tn{background:var(--tile);aspect-ratio:3/4}
+.it .tn img{width:100%;height:100%;object-fit:contain;padding:6px}
+.it .tn.real img{object-fit:cover;padding:0}
+.it b{font-weight:500;font-size:14px;display:block}
+.it span{font-size:13px;color:var(--soft);display:block}
+.lfoot{border-top:1px solid var(--line);padding:16px 20px 20px;flex:none}
+.tot{display:flex;justify-content:space-between;margin-bottom:12px;font-size:14px}
+.tot b{font-size:18px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--black);color:#F4F1EA;border-left:3px solid var(--gold);padding:12px 18px;font-size:14px;opacity:0;transition:.3s var(--ease);z-index:60;pointer-events:none;max-width:92vw}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:25;width:56px;height:56px;border-radius:50%;background:#0B0B0B;color:var(--gold2);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25);border:1px solid rgba(215,181,109,.5)}
+.wa-float svg{width:26px;height:26px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav class="tl"><a href="#catalogo">Catálogo</a><a class="hide" href="#especial">Diseño especial</a><a class="hide" href="#telas">Telas</a></nav>
+    <a class="mark" href="#inicio">GOLDEN <b>LOOM</b></a>
+    <div class="tr"><a class="hide" href="https://wa.me/50254500392" target="_blank" rel="noopener">WhatsApp 5450 0392</a>
+      <button class="bag" id="bagBtn" aria-label="Mi cotización"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="bagN">0</i></button></div>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <span class="line"></span>
+      <h1>Prendas que <em>visten</em> tu marca</h1>
+      <p>Polos, camisas y camisetas hechas a pedido en Guatemala, con bordado, estampado y reflectivo para empresas, iglesias, equipos y colegios.</p>
+      <div class="btns"><a class="b gold" href="#catalogo">Ver catálogo</a><a class="b ghost" href="#especial">Diseño especial</a></div>
+    </div>
+    <div class="stagepics" aria-hidden="true">
+      <img class="a" src="img/camisa-vestir-blanca.webp" alt="">
+      <img class="b2" src="img/polo-lisa-negro.webp" alt="">
+      <img class="c" src="img/polo-lisa-beige.webp" alt="">
+    </div>
+  </div>
+  <div class="facts"><div class="wrap">
+    <div><b>Mayoreo y menudeo</b>Desde una pieza</div>
+    <div><b>Tallas S a XL</b>Y línea infantil 2 a 14</div>
+    <div><b>Bordado y estampado</b>Con tu logo o diseño</div>
+    <div><b>Cotización por WhatsApp</b>Respuesta el mismo día</div>
+  </div></div>
+</section>
+
+<div class="cats" id="catalogo">
+  <div class="wrap">
+    <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar prenda o color" aria-label="Buscar"></label>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="sec">
+    <div class="sechd"><div><h2 id="catT">Toda la colección</h2><p id="catD">Elige una prenda para ver sus colores, telas y tallas, y agrégala a tu cotización.</p></div><span class="count" id="count"></span></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+
+<section class="band" id="especial">
+  <div class="wrap">
+    <div>
+      <span class="line"></span>
+      <h2>Diseño <em>especial</em> para tu empresa o grupo</h2>
+      <p>Tomamos cualquier prenda del catálogo y la convertimos en tu uniforme: tu logo bordado, nombres, colores de tu marca o franjas reflectivas.</p>
+      <div class="techs"><span>Bordado</span><span>Estampado</span><span>Vinil textil</span><span>Reflectivo</span><span>Etiqueta con tu marca</span></div>
+      <ol class="steps">
+        <li><i>01</i><div><b>Elige la prenda y el color</b><span>Desde el catálogo, con la tela y las tallas que necesitas.</span></div></li>
+        <li><i>02</i><div><b>Envíanos tu logo o idea</b><span>Por WhatsApp, en foto o archivo. Lo preparamos para bordar o estampar.</span></div></li>
+        <li><i>03</i><div><b>Aprueba tu muestra digital</b><span>Te mostramos cómo queda antes de producir.</span></div></li>
+      </ol>
+      <div class="btns"><a class="b gold" id="espWa" href="#" target="_blank" rel="noopener">Quiero un diseño especial</a></div>
+    </div>
+    <div class="mosaic">
+      <figure class="cut"><img src="img/polo-bordado-empresa.webp" alt="Polo azul marino con logo bordado de empresa"><figcaption>Polo bordada para empresa</figcaption></figure>
+      <figure class="cut"><img src="img/playera-reflectiva-empresa.webp" alt="Playera naranja con franjas reflectivas y logo"><figcaption>Reflectivo con logo</figcaption></figure>
+      <figure><img src="img/real-polos-bordados.webp" alt="Polos de colores con bordado de grupo"><figcaption>Polos bordadas para grupo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="telas">
+  <div class="sechd"><div><h2>Nuestras telas</h2><p>Te ayudamos a escoger según el uso: oficina, campo, deporte o evento.</p></div></div>
+  <div class="fabs">
+    <div><b>Piqué</b><span>Textura de panal, la tela clásica de las polos. Se ve ejecutiva.</span></div>
+    <div><b>Algodón hilo 20</b><span>Más gruesa y resistente. Ideal para uniformes de trabajo.</span></div>
+    <div><b>Algodón hilo 24</b><span>Más fina y ligera. Uso diario, promociones y eventos.</span></div>
+    <div><b>Algodón peinado</b><span>Tacto suave y colores firmes, para casual y regalo.</span></div>
+    <div><b>Dry-fit</b><span>Seca rápido y es fresca. Deporte, campo y seguridad.</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><span class="mark">GOLDEN <b style="color:var(--gold2)">LOOM</b></span><p style="margin:0;max-width:300px">Ropa personalizada hecha en Guatemala. Precios por cotización según cantidad, tela y técnica.</p></div>
+    <div><h4>Catálogo</h4><a href="#catalogo" data-go="polos">Polos</a><a href="#catalogo" data-go="camisas">Camisas</a><a href="#catalogo" data-go="camisetas">Camisetas</a><a href="#catalogo" data-go="seguridad">Seguridad</a></div>
+    <div><h4>Servicios</h4><a href="pagina-web/">Página web</a><a href="probador/">Probador virtual</a><a href="#especial">Diseño especial</a><a href="#especial">Bordado</a><a href="#especial">Estampado</a><a href="#telas">Telas</a></div>
+    <div><h4>Contacto</h4><a href="https://wa.me/50254500392" target="_blank" rel="noopener">WhatsApp +502 5450 0392</a><a href="https://wa.me/50249769808" target="_blank" rel="noopener">Alterno +502 4976 9808</a></div>
+  </div>
+  <div class="wrap legal">© Golden Loom · Guatemala</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50254500392" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg></a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="pd" role="dialog" aria-modal="true" aria-labelledby="pdT">
+  <div class="dhd"><h3>Detalle de la prenda</h3><button class="x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="pd" id="pdBody"></div>
+</aside>
+<aside class="drawer sm" id="bag" role="dialog" aria-modal="true" aria-labelledby="bagT">
+  <div class="dhd"><h3 id="bagT">Mi cotización</h3><button class="x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="list" id="bagList"></div>
+  <div class="lfoot">
+    <div class="tot"><span>Total de piezas</span><b id="bagTot">0</b></div>
+    <a class="b dark" style="width:100%" id="bagWa" href="#" target="_blank" rel="noopener">Enviar cotización por WhatsApp</a>
+    <p class="note">Te respondemos con precios según cantidad, tela y técnica.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ===== DATOS (CAMBIA AQUÍ) ===== */
+const WA='50254500392';
+const CATS=[
+  ['todo','Todo','Toda la colección','Elige una prenda para ver sus colores, telas y tallas, y agrégala a tu cotización.'],
+  ['polos','Polos','Polos','Piqué o dry-fit, lisas o con tu logo bordado.'],
+  ['camisas','Camisas','Camisas','Manga corta y de vestir, para oficina y uniforme corporativo.'],
+  ['camisetas','Camisetas','Camisetas','Cuello redondo en 12 colores, lista para estampar.'],
+  ['seguridad','Seguridad','Ropa con reflectivo','Alta visibilidad para trabajo de campo, construcción y transporte.'],
+  ['sinmanga','Sin manga e infantil','Sin manga e infantil','Frescas para el calor, en tallas de adulto y de niño.']
+];
+const TELAS={polo:['Piqué','Dry-fit'],camisa:['Oxford','Popelina'],camiseta:['Hilo 20','Hilo 24','Algodón peinado','Dry-fit'],seg:['Dry-fit','Hilo 20'],sm:['Hilo 24','Hilo 20','Dry-fit']};
+const TECS=['Lisa','Bordado','Estampado','Vinil textil','Reflectivo'];
+const LUGAR=['Pecho izquierdo','Pecho derecho','Centro','Espalda','Manga'];
+const AD=['S','M','L','XL'], NI=['2','4','6','8','10','12','14'];
+const P=[
+ {id:'polo-clasica',n:'Polo clásica',cat:'polos',tela:'polo',tag:'Más pedida',d:'Cuello tejido, tapeta de tres botones y puños de rib. La base perfecta para bordar tu logo.',
+  c:[['Negro','#141414','polo-lisa-negro'],['Marino','#1C2541','polo-lisa-marino'],['Blanco','#F4F3EF','polo-lisa-blanco'],['Gris','#9A9DA1','polo-lisa-gris'],['Azul rey','#2448A6','polo-lisa-azul-rey'],['Vino','#6B1E2C','polo-lisa-vino'],['Verde botella','#1E4B39','polo-lisa-verde'],['Beige','#D6C4A2','polo-lisa-beige']]},
+ {id:'polo-bordada',n:'Polo bordada para empresa',cat:'polos',tela:'polo',tag:'Trabajo real',real:0,d:'Polo con logo bordado en pecho y manga. Así entregamos los uniformes de nuestros clientes.',c:[['Marino','#1C2541','polo-bordado-empresa']],tec:'Bordado'},
+ {id:'polo-tricolor',n:'Polo tricolor',cat:'polos',tela:'polo',d:'Polo de bloques en rojo, negro y blanco. Ideal para equipos y eventos.',c:[['Rojo, negro y blanco','#B2262F','polo-tricolor']]},
+ {id:'camisa-mc',n:'Camisa manga corta',cat:'camisas',tela:'camisa',d:'Cuello formal y botones al frente. Fresca para el clima de Guatemala.',
+  c:[['Blanco','#F4F3EF','mc-camisa-blanca'],['Negro','#141414','mc-camisa-negra'],['Celeste','#8DB8DE','mc-camisa-celeste'],['Café','#5A3A27','mc-camisa-cafe'],['Mostaza','#C8992E','mc-camisa-mostaza'],['Verde','#1E5B3A','mc-camisa-verde'],['Vino','#6B1E2C','mc-camisa-vino']]},
+ {id:'camisa-vestir',n:'Camisa de vestir manga larga',cat:'camisas',tela:'camisa',tag:'Nueva',d:'Corte entallado y puños con botón. Para ejecutivos, ministerios y eventos formales.',
+  c:[['Blanco','#F4F3EF','camisa-vestir-blanca'],['Negro','#141414','camisa-vestir-negra'],['Olivo','#6E7B4E','camisa-vestir-olivo'],['Verde','#1E5B3A','camisa-vestir-verde'],['Vino','#6B1E2C','camisa-vestir-vino'],['Café','#5A3A27','camisa-vestir-cafe']]},
+ {id:'camiseta',n:'Camiseta cuello redondo',cat:'camisetas',tela:'camiseta',d:'Camiseta lisa de manga corta, lista para estampar o bordar.',
+  c:[['Blanco','#F4F3EF','mc-camiseta-blanca'],['Negro','#141414','mc-camiseta-negra'],['Marino','#1C2541','mc-camiseta-marino'],['Gris','#9A9DA1','mc-camiseta-gris'],['Azul rey','#2448A6','mc-camiseta-azul-rey'],['Celeste','#8DB8DE','mc-camiseta-celeste'],['Rojo','#B2262F','mc-camiseta-roja'],['Vino','#6B1E2C','mc-camiseta-vino'],['Verde','#1E5B3A','mc-camiseta-verde'],['Amarillo','#EBC53B','mc-camiseta-amarilla'],['Naranja','#E2671D','mc-camiseta-naranja'],['Beige','#D6C4A2','mc-camiseta-beige']]},
+ {id:'camisa-trabajo',n:'Camisa de trabajo con reflectivo',cat:'seguridad',tela:'seg',tag:'Trabajo real',d:'Camisa de botones con franjas reflectivas en pecho y mangas.',c:[['Negro','#141414','camisa-reflectiva']],tec:'Reflectivo'},
+ {id:'ml-reflectiva',n:'Camisa manga larga reflectiva',cat:'seguridad',tela:'seg',d:'Alta visibilidad con doble franja reflectiva en torso y brazos.',c:[['Verde lima','#C8E33A','mc-reflectiva-lima'],['Naranja','#E2671D','mc-reflectiva-naranja'],['Marino','#1C2541','mc-reflectiva-marino']],tec:'Reflectivo'},
+ {id:'playera-empresa',n:'Playera reflectiva con logo',cat:'seguridad',tela:'seg',tag:'Trabajo real',d:'Manga larga con reflectivo y logo de la empresa estampado.',c:[['Naranja','#E2671D','playera-reflectiva-empresa']],tec:'Reflectivo'},
+ {id:'chaleco',n:'Chaleco reflectivo',cat:'seguridad',tela:'seg',tag:'Trabajo real',d:'Chaleco de seguridad con franjas reflectivas y número o nombre en la espalda.',c:[['Naranja','#E2671D','chaleco-reflectivo']],tec:'Reflectivo'},
+ {id:'sin-manga',n:'Camiseta sin manga',cat:'sinmanga',tela:'sm',real:1,tag:'Foto real',d:'Fresca y cómoda, de algodón. En tallas de adulto y de niño.',c:[['Negro','#141414','real-sinmanga-negra'],['Blanco','#F4F3EF','real-sinmanga-blanca'],['Amarillo','#EBC53B','real-sinmanga-amarilla'],['Gris','#BFC3C8','real-sinmanga-gris']],kids:1},
+ {id:'sin-manga-nino',n:'Sin manga infantil',cat:'sinmanga',tela:'sm',real:1,tag:'Foto real',d:'Camiseta sin manga para niño y niña, tallas 2 a 14.',c:[['Blanco','#F4F3EF','real-sinmanga-nino'],['Amarillo','#EBC53B','real-sinmanga-nino-amarilla']],kids:2},
+ {id:'polo-grupo',n:'Polos bordadas para grupo',cat:'polos',tela:'polo',real:1,tag:'Trabajo real',d:'Polos de colores con el logo de tu iglesia, colegio o grupo bordado.',c:[['Rojo','#B2262F','real-polos-bordados'],['Amarillo','#EBC53B','real-polos-bordados'],['Azul rey','#2448A6','real-polos-bordados']],tec:'Bordado',kids:1}
+];
+
+/* ===== ESTADO ===== */
+const $=i=>document.getElementById(i), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=f=>'img/'+f+'.webp';
+let cat='todo', q='', pick={}, bag=[], cur=null;
+try{bag=JSON.parse(localStorage.getItem('gl-cotizacion')||'[]')}catch(e){}
+const saveBag=()=>{try{localStorage.setItem('gl-cotizacion',JSON.stringify(bag))}catch(e){}};
+const sizesOf=p=>p.kids===2?NI:p.kids===1?AD.concat(NI):AD;
+
+/* ===== CATÁLOGO ===== */
+$('chips').innerHTML=CATS.map(([k,n])=>`<button data-cat="${k}" aria-pressed="${k===cat}">${n}</button>`).join('');
+function drawGrid(){
+  const C=CATS.find(c=>c[0]===cat), t=q.trim().toLowerCase();
+  const list=P.filter(p=>(cat==='todo'||p.cat===cat)&&(!t||(p.n+' '+p.c.map(c=>c[0]).join(' ')+' '+TELAS[p.tela].join(' ')).toLowerCase().includes(t)));
+  $('catT').textContent=t?'Resultados para “'+q.trim()+'”':C[2]; $('catD').textContent=C[3];
+  $('count').textContent=list.length+(list.length===1?' prenda':' prendas');
+  $('grid').innerHTML=list.length?list.map((p,i)=>{const k=pick[p.id]||0,c=p.c[k];
+    return `<article class="card" style="animation-delay:${Math.min(i,8)*50}ms">
+      <button class="ph ${p.real?'real':''}" data-open="${p.id}" aria-label="Ver ${esc(p.n)}">${p.tag?`<span class="tag ${/real/i.test(p.tag)?'g':''}">${p.tag}</span>`:''}<img loading="lazy" src="${img(c[2])}" alt="${esc(p.n)} color ${esc(c[0])}"><span class="quick">Ver colores y tallas</span></button>
+      <div class="meta"><div><b>${esc(p.n)}</b><span>${TELAS[p.tela].join(' · ')}</span></div></div>
+      ${p.c.length>1?`<div class="dots">${p.c.slice(0,6).map((x,j)=>`<button style="background:${x[1]}" title="${x[0]}" aria-label="${x[0]}" aria-pressed="${j===k}" data-dot="${p.id}" data-k="${j}"></button>`).join('')}${p.c.length>6?`<small>+${p.c.length-6}</small>`:''}</div>`:`<div class="dots"><small>${esc(c[0])}</small></div>`}
+    </article>`}).join(''):`<p class="empty">No encontramos prendas con esa búsqueda. Prueba con “polo”, “negro” o “dry-fit”.</p>`;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button,a'); if(!b) return; const d=b.dataset;
+  if(d.cat){cat=d.cat; document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.cat===cat)); drawGrid(); return}
+  if(d.go){cat=d.go; document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.cat===cat)); drawGrid(); return}
+  if(d.dot){pick[d.dot]=+d.k; const card=b.closest('.card'),p=P.find(x=>x.id===d.dot),c=p.c[+d.k]; card.querySelector('.ph img').src=img(c[2]); card.querySelectorAll('[data-dot]').forEach(x=>x.setAttribute('aria-pressed',x===b)); return}
+  if(d.open) return openP(d.open);
+  if('close' in d) return closeAll();
+});
+document.addEventListener('mouseover',e=>{const b=e.target.closest('[data-dot]'); if(b&&matchMedia('(hover:hover)').matches) b.click()});
+$('q').addEventListener('input',e=>{q=e.target.value; drawGrid()});
+
+/* ===== DETALLE ===== */
+function openP(id){
+  const p=P.find(x=>x.id===id);
+  cur={id,k:pick[id]||0,tela:TELAS[p.tela][0],tec:p.tec||'Lisa',lugar:p.tec&&p.tec!=='Lisa'?['Pecho izquierdo']:[],qty:{},notes:''};
+  drawP(); open('pd');
+}
+function drawP(){
+  const p=P.find(x=>x.id===cur.id), c=p.c[cur.k], S=sizesOf(p), tot=S.reduce((a,z)=>a+(cur.qty[z]||0),0);
+  $('pdBody').innerHTML=`<div class="gal ${p.real?'real':''}">${p.tag&&/real/i.test(p.tag)?`<span class="tag">${p.tag}</span>`:''}<img src="${img(c[2])}" alt="${esc(p.n)} color ${esc(c[0])}">
+    ${p.c.length>1?`<div class="thumbs">${p.c.map((x,j)=>`<button data-pk="${j}" aria-pressed="${j===cur.k}" aria-label="${x[0]}"><img src="${img(x[2])}" alt=""></button>`).join('')}</div>`:''}</div>
+  <div class="info">
+    <h2 id="pdT">${esc(p.n)}</h2>
+    <p class="sub">${esc(p.d)}</p>
+    <span class="ask">Precio según cantidad · cotiza sin compromiso</span>
+    <div class="lbl"><b>Color</b><span>${esc(c[0])}</span></div>
+    <div class="sw">${p.c.map((x,j)=>`<button style="background:${x[1]}" aria-label="${x[0]}" title="${x[0]}" aria-pressed="${j===cur.k}" data-pk="${j}"></button>`).join('')}</div>
+    <div class="lbl"><b>Tela</b></div>
+    <div class="opts">${TELAS[p.tela].map(t=>`<button data-tela="${t}" aria-pressed="${cur.tela===t}">${t}</button>`).join('')}</div>
+    <div class="lbl"><b>Personalización</b></div>
+    <div class="opts">${TECS.map(t=>`<button data-tec="${t}" aria-pressed="${cur.tec===t}">${t}</button>`).join('')}</div>
+    ${cur.tec!=='Lisa'?`<div class="lbl"><b>Ubicación</b><span>Puedes elegir varias</span></div><div class="opts">${LUGAR.map(t=>`<button data-lugar="${t}" aria-pressed="${cur.lugar.includes(t)}">${t}</button>`).join('')}</div>`:''}
+    <div class="lbl"><b>Tallas y cantidades</b><span>${tot} pieza${tot===1?'':'s'}</span></div>
+    <div class="sizes">${S.map(z=>`<div class="sz"><button data-dec="${z}" aria-label="Menos talla ${z}">−</button><b>${z}</b><output>${cur.qty[z]||0}</output><button data-inc="${z}" aria-label="Más talla ${z}">+</button></div>`).join('')}</div>
+    <div class="lbl"><b>Notas</b><span>Opcional</span></div>
+    <textarea id="pdNotes" placeholder="Ej.: logo de la empresa en el pecho, fecha de entrega">${esc(cur.notes)}</textarea>
+    <div class="acts"><button class="b dark" id="addBag">Agregar a mi cotización</button><a class="b out" id="oneWa" href="${waLink([item()])}" target="_blank" rel="noopener">Cotizar solo esta por WhatsApp</a></div>
+    <p class="note">${p.real?'Foto real de nuestro trabajo. ':''}Todas las prendas se hacen en corte de caballero y de dama.</p>
+  </div>`;
+}
+const item=()=>{const p=P.find(x=>x.id===cur.id); return {id:p.id,n:p.n,color:p.c[cur.k][0],f:p.c[cur.k][2],real:p.real?1:0,tela:cur.tela,tec:cur.tec,lugar:cur.tec==='Lisa'?[]:cur.lugar.slice(),qty:Object.assign({},cur.qty),notes:cur.notes}};
+$('pdBody').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return; const d=b.dataset;
+  if(d.pk!==undefined){cur.k=+d.pk; pick[cur.id]=cur.k}
+  else if(d.tela) cur.tela=d.tela;
+  else if(d.tec){cur.tec=d.tec; if(d.tec!=='Lisa'&&!cur.lugar.length) cur.lugar=['Pecho izquierdo']}
+  else if(d.lugar){const i=cur.lugar.indexOf(d.lugar); i<0?cur.lugar.push(d.lugar):cur.lugar.splice(i,1)}
+  else if(d.inc) cur.qty[d.inc]=(cur.qty[d.inc]||0)+1;
+  else if(d.dec) cur.qty[d.dec]=Math.max(0,(cur.qty[d.dec]||0)-1);
+  else if(b.id==='addBag'){
+    const it=item(); if(!Object.values(it.qty).some(Boolean)) it.qty={'Por definir':1};
+    bag.push(it); saveBag(); drawBag(); toast('Agregada a tu cotización: '+it.n+', '+it.color.toLowerCase()); closeAll(); return }
+  else return;
+  const sc=$('pdBody').scrollTop; drawP(); $('pdBody').scrollTop=sc;
+});
+$('pdBody').addEventListener('input',e=>{if(e.target.id==='pdNotes'){cur.notes=e.target.value; $('oneWa').href=waLink([item()])}});
+
+/* ===== COTIZACIÓN ===== */
+function line(it,i){
+  const q=Object.entries(it.qty).filter(([,v])=>v).map(([z,v])=>z==='Por definir'?'tallas por definir':`${z}: ${v}`).join(', ');
+  return `${i+1}. ${it.n} · ${it.color} · ${it.tela} · ${it.tec}${it.lugar.length?' ('+it.lugar.join(', ').toLowerCase()+')':''}\n   Tallas: ${q||'por definir'}${it.notes?'\n   Notas: '+it.notes:''}`;
+}
+const pieces=it=>Object.entries(it.qty).reduce((a,[z,v])=>a+(z==='Por definir'?0:v),0);
+function waLink(items){
+  const tot=items.reduce((a,it)=>a+pieces(it),0);
+  const msg='Hola Golden Loom, quiero cotizar:\n'+items.map(line).join('\n')+(tot?`\nTotal: ${tot} piezas`:'');
+  return 'https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+}
+function drawBag(){
+  $('bagN').textContent=bag.length; $('bagN').hidden=!bag.length;
+  $('bagTot').textContent=bag.reduce((a,it)=>a+pieces(it),0);
+  $('bagList').innerHTML=bag.length?bag.map((it,i)=>`<div class="it"><div class="tn ${it.real?'real':''}"><img src="${img(it.f)}" alt=""></div><div><b>${esc(it.n)}</b><span>${esc(it.color)} · ${esc(it.tela)}</span><span>${esc(it.tec)}${it.lugar.length?' · '+esc(it.lugar.join(', ')):''}</span><span>${esc(Object.entries(it.qty).filter(([,v])=>v).map(([z,v])=>z==='Por definir'?'Tallas por definir':z+': '+v).join(' · '))}</span></div><button class="x" data-rm="${i}" aria-label="Quitar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>`).join(''):`<p class="empty">Tu cotización está vacía. Abre una prenda del catálogo y agrégala aquí.</p>`;
+  $('bagWa').href=bag.length?waLink(bag):'https://wa.me/'+WA; $('bagWa').textContent=bag.length?'Enviar cotización por WhatsApp':'Escribirnos por WhatsApp';
+}
+$('bagList').addEventListener('click',e=>{const b=e.target.closest('[data-rm]'); if(b){bag.splice(+b.dataset.rm,1); saveBag(); drawBag()}});
+$('bagBtn').onclick=()=>{drawBag(); open('bag')};
+$('espWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hola Golden Loom, quiero un diseño especial para mi empresa o grupo. Les envío mi logo.');
+
+/* ===== PANELES ===== */
+let last=null;
+function open(id){last=document.activeElement; $('scrim').classList.add('on'); $(id).classList.add('on'); document.body.style.overflow='hidden'; setTimeout(()=>$(id).querySelector('.x').focus(),60)}
+function closeAll(){['pd','bag'].forEach(i=>$(i).classList.remove('on')); $('scrim').classList.remove('on'); document.body.style.overflow=''; last&&last.focus&&last.focus()}
+$('scrim').onclick=closeAll;
+addEventListener('keydown',e=>{if(e.key==='Escape') closeAll()});
+let tt; function toast(m){const t=$('toast'); t.textContent=m; t.classList.add('on'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('on'),2600)}
+
+drawGrid(); drawBag();
+}
+</script>
+</body>
+</html>
